@@ -3,6 +3,14 @@
 In this in class program 1 we came to know about the use of pycharm.
 ### In this exercise i have did three sub tasks.
 
+## Differences between python-2 and python-3
+Python-2 is introduced in oct 2000 and python-3 os introduced in Dec-2008.
+Back Compatability is not possible in python-3 even though if the support is given by the python-2.In all other languages it is there except in python.
+ There are some key issues to use python-2 instead of python-3 they are for example if you want to deploy it to some variable, you dont control, that may require you to use a specific version.
+It is afraid to use python3 because of dependency.
+
+
+
 
 The First task is to find the version of python in pycharm, by using sys.version we can find the version that is installed in one's Laptop
 
