@@ -11,5 +11,7 @@ The First task is to find the version of python in pycharm, by using sys.version
 
 The second task is print first name and second name and then we should reverse the names that we have entered along with each character.
 
+![](https://github.com/Madhukar1268/icp1python/blob/master/documentation/icp1.random.PNG)
+
 
 The Third task is to find the random number and need to guess the number with the system and the program should include the rules of random guessing.We need to try guessing untill it matches with the correct number. 
